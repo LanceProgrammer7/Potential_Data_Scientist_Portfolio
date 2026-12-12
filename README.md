@@ -30,7 +30,7 @@ Project work included:
 - Precision, recall, F1 score, and ROC-AUC evaluation
 - Interpretation of the most important predictors
 
-[View project](projects/customer-churn-prediction/)
+[View project](https://github.com/users/LanceProgrammer7/projects/11/views/1)
 ### 2. Sales Forecasting
 Analyzed historical sales data to identify trends and estimate future demand.
 
@@ -42,7 +42,7 @@ Project work included:
 - Model evaluation using appropriate error metrics
 - Business recommendations based on the results
 
-[View project](projects/sales-forecasting/)
+[View project](https://github.com/users/LanceProgrammer7/projects/12/views/1)
 ### 3. Statistical Analysis
 Investigated the relationship between [variable A] and [variable B] using
 descriptive statistics and hypothesis testing.
@@ -55,7 +55,7 @@ Project work included:
 - Statistical testing
 - Interpretation of results and limitations
 
-[View project](projects/statistical-analysis/)
+[View project](https://github.com/users/LanceProgrammer7/projects/13/views/1)
 ## Selected Results
 Examples of findings from the projects include:
 - [Finding supported by your analysis]
